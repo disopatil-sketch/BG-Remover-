@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">BG Remover</string>
+    <string name="app_subtitle">AI बैकग्राउंड इरेज़र</string>
+    <string name="nav_home">होम</string>
+    <string name="nav_live_video">लाइव वीडियो</string>
+    <string name="nav_templates">टेम्प्लेट्स</string>
+    <string name="nav_projects">प्रोजेक्ट्स</string>
+    <string name="nav_settings">सेटिंग्स</string>
+    <string name="cta_remove_bg">बैकग्राउंड हटाएँ</string>
+    <string name="cta_live_video">लाइव वीडियो BG</string>
+    <string name="cta_batch_remove">बैच रिमूव</string>
+    <string name="cta_camera">कैमरा</string>
+    <string name="cta_gallery">गैलरी</string>
+    <string name="cta_try_sample">सैंपल आज़माएँ</string>
+    <string name="tab_erase">मिटाएँ</string>
+    <string name="tab_restore">पुनर्स्थापित</string>
+    <string name="tab_background">बैकग्राउंड</string>
+    <string name="tab_adjust">एडजस्ट</string>
+    <string name="tab_effects">इफेक्ट्स</string>
+    <string name="export_save_gallery">गैलरी में सेव करें</string>
+    <string name="export_save_project">प्रोजेक्ट सेव करें</string>
+    <string name="export_share">शेयर करें</string>
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="settings_theme">थीम</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_cloud_ai">क्लाउड AI प्रोसेसिंग (Gemini)</string>
+    <string name="settings_privacy">गोपनीयता नीति और डेटा सुरक्षा</string>
+    <string name="premium_title">BG Remover प्रो</string>
+    <string name="onboarding_skip">छोड़ें</string>
+    <string name="onboarding_next">आगे</string>
+    <string name="onboarding_start">शुरू करें</string>
+</resources>

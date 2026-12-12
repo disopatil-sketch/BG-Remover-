@@ -1,0 +1,6 @@
+{
+  "name": "BG Remover",
+  "description": "AI Background Eraser, Live Video Segmentation & Photo Editor",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

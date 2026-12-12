@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">BG Remover</string>
+    <string name="app_subtitle">AI Background Eraser</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_live_video">Live Video</string>
+    <string name="nav_templates">Templates</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cta_remove_bg">Remove Background</string>
+    <string name="cta_live_video">Live Video BG</string>
+    <string name="cta_batch_remove">Batch Remove</string>
+    <string name="cta_camera">Camera</string>
+    <string name="cta_gallery">Gallery</string>
+    <string name="cta_try_sample">Try Sample</string>
+    <string name="tab_erase">Erase</string>
+    <string name="tab_restore">Restore</string>
+    <string name="tab_background">Background</string>
+    <string name="tab_adjust">Adjust</string>
+    <string name="tab_effects">Effects</string>
+    <string name="export_save_gallery">Save to Gallery</string>
+    <string name="export_save_project">Save Project</string>
+    <string name="export_share">Share</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_cloud_ai">Cloud AI Processing (Gemini)</string>
+    <string name="settings_privacy">Privacy Policy &amp; Data Safety</string>
+    <string name="premium_title">BG Remover Pro</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_start">Get Started</string>
+</resources>
